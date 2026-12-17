@@ -2,6 +2,7 @@ import java.io.Serializable;
 import java.time.LocalDateTime;
 //apointment java file
 public class Appointment implements Serializable {
+    //private variables
     private static final long serialVersionUID = 1L;
 
     private String appointmentType;   // Vet Visit, Vaccination, Grooming
